@@ -1,0 +1,59 @@
+# Python and local settings
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.vscode/
+.DS_Store
+/DATA/conversion_check/
+
+# Tool workspaces, simulation intermediates and logs
+.Xil/
+xsim.dir/
+*.jou
+*.log
+*.wdb
+*.pb
+*.str
+*.cache/
+*.runs/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.tmp/
+_ide/
+*.backup.*
+/inference_build/vitis_ws/
+/recording_build/I_hateVitis/
+/recording_build/record_plz/build/
+/recording_build/record_plz/export/
+/recording_build/.rigel_lopper
+/recording_build/filter_comparison/
+/code/fir_output/hw_check/
+/code/iir_output/hw_check/
+
+# Vivado projects reference the top-level HDL wrappers.
+/recording_build/record.gen/**
+!/recording_build/record.gen/**/
+/inference_build/vivado/inference.gen/**
+!/inference_build/vivado/inference.gen/**/
+!/recording_build/record.gen/sources_1/bd/design_1/hdl/design_1_wrapper.v
+!/inference_build/vivado/inference.gen/sources_1/bd/rtl/hdl/design_1_wrapper.vhd
+
+# Retain the exported IP and top-level HLS reports needed by Vivado and make_figures.py.
+/inference_build/hls/build/**
+!/inference_build/hls/build/**/
+!/inference_build/hls/build/*_prj/sol/impl/ip/**
+!/inference_build/hls/build/*_prj/sol/syn/report/*_accel_csynth.rpt
+/inference_build/hls/build/*_prj/sol/impl/ip/*.zip
+/inference_build/hls/build/*_prj/sol/impl/ip/*.jou
+/inference_build/hls/build/*_prj/sol/impl/ip/*.log
+
+# Keep complete measurements, skip caches and incomplete replays.
+/inference_build/results/cache/
+/inference_build/results/logs/
+/inference_build/results/epoch_runs/**/cache/
+/inference_build/results/board_replay_partial*
+/inference_build/results/live_log_*.csv
+!/inference_build/results/live_log_20261217_141307.csv

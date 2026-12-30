@@ -1,0 +1,128 @@
+[
+ {
+  "model": "cnn",
+  "cond": "raw",
+  "float": {
+   "val": 0.9362,
+   "test": 0.5608
+  },
+  "direct": {
+   "val": 0.9362,
+   "test": 0.57
+  },
+  "qat": {
+   "val": 0.9362,
+   "test": 0.5593
+  },
+  "deployed": {
+   "val": 0.9362,
+   "test": 0.5593
+  },
+  "reproduces_deployed": true
+ },
+ {
+  "model": "snn",
+  "cond": "raw",
+  "float": {
+   "val": 0.9248,
+   "test": 0.5487
+  },
+  "direct": {
+   "val": 0.9271,
+   "test": 0.5437
+  },
+  "qat": {
+   "val": 0.9339,
+   "test": 0.5757
+  },
+  "deployed": {
+   "val": 0.9339,
+   "test": 0.5757
+  },
+  "reproduces_deployed": true
+ },
+ {
+  "model": "snn",
+  "cond": "fir",
+  "float": {
+   "val": 0.9362,
+   "test": 0.5693
+  },
+  "direct": {
+   "val": 0.9385,
+   "test": 0.5679
+  },
+  "qat": {
+   "val": 0.9476,
+   "test": 0.5579
+  },
+  "deployed": {
+   "val": 0.9476,
+   "test": 0.5579
+  },
+  "reproduces_deployed": true
+ },
+ {
+  "model": "snn",
+  "cond": "iir",
+  "float": {
+   "val": 0.9317,
+   "test": 0.5736
+  },
+  "direct": {
+   "val": 0.9271,
+   "test": 0.5608
+  },
+  "qat": {
+   "val": 0.9385,
+   "test": 0.58
+  },
+  "deployed": {
+   "val": 0.9385,
+   "test": 0.58
+  },
+  "reproduces_deployed": true
+ },
+ {
+  "model": "cnn",
+  "cond": "fir",
+  "float": {
+   "val": 0.9431,
+   "test": 0.5537
+  },
+  "direct": {
+   "val": 0.9431,
+   "test": 0.5629
+  },
+  "qat": {
+   "val": 0.9499,
+   "test": 0.5601
+  },
+  "deployed": {
+   "val": 0.9499,
+   "test": 0.5601
+  },
+  "reproduces_deployed": true
+ },
+ {
+  "model": "cnn",
+  "cond": "iir",
+  "float": {
+   "val": 0.9408,
+   "test": 0.5565
+  },
+  "direct": {
+   "val": 0.9408,
+   "test": 0.5629
+  },
+  "qat": {
+   "val": 0.9385,
+   "test": 0.5473
+  },
+  "deployed": {
+   "val": 0.9385,
+   "test": 0.5473
+  },
+  "reproduces_deployed": true
+ }
+]

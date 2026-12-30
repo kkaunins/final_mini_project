@@ -1,0 +1,225 @@
+{
+ "filters_board_vs_model": {
+  "recordings": 34,
+  "samples": 16463,
+  "missing_samples": 0,
+  "fir": {
+   "values": 95922,
+   "different": 0,
+   "max_abs_diff": 0
+  },
+  "iir": {
+   "values": 57978,
+   "different": 0,
+   "max_abs_diff": 0
+  }
+ },
+ "packet_faults": {
+  "clean": {
+   "sent": 5000,
+   "damaged": 0,
+   "received_correct": 5000,
+   "accepted_wrong": 0,
+   "intact_but_lost": 0
+  },
+  "bit_flip": {
+   "sent": 5000,
+   "damaged": 100,
+   "received_correct": 4900,
+   "accepted_wrong": 0,
+   "intact_but_lost": 0
+  },
+  "byte_lost": {
+   "sent": 5000,
+   "damaged": 100,
+   "received_correct": 4900,
+   "accepted_wrong": 0,
+   "intact_but_lost": 0
+  },
+  "packet_lost": {
+   "sent": 5000,
+   "damaged": 100,
+   "received_correct": 4900,
+   "accepted_wrong": 0,
+   "intact_but_lost": 0
+  },
+  "noise_between": {
+   "sent": 5000,
+   "damaged": 0,
+   "received_correct": 5000,
+   "accepted_wrong": 0,
+   "intact_but_lost": 0
+  }
+ },
+ "robustness_simulated": {
+  "condition": "iir",
+  "cases": {
+   "unchanged": {
+    "val": {
+     "cnn": 0.9385,
+     "snn": 0.9385,
+     "idle_called_gesture": {
+      "cnn": 0.0108,
+      "snn": 0.0108
+     },
+     "gesture_called_idle": {
+      "cnn": 0.0231,
+      "snn": 0.0231
+     }
+    },
+    "test": {
+     "cnn": 0.5473,
+     "snn": 0.58,
+     "idle_called_gesture": {
+      "cnn": 0.0877,
+      "snn": 0.1068
+     },
+     "gesture_called_idle": {
+      "cnn": 0.0029,
+      "snn": 0.0029
+     }
+    }
+   },
+   "speed x0.7": {
+    "val": {
+     "cnn": 0.8702,
+     "snn": 0.7859
+    },
+    "test": {
+     "cnn": 0.5025,
+     "snn": 0.4925
+    }
+   },
+   "speed x1.4": {
+    "val": {
+     "cnn": 0.9021,
+     "snn": 0.8223
+    },
+    "test": {
+     "cnn": 0.5338,
+     "snn": 0.5039
+    }
+   },
+   "amplitude x0.5": {
+    "val": {
+     "cnn": 0.9294,
+     "snn": 0.8907
+    },
+    "test": {
+     "cnn": 0.5402,
+     "snn": 0.565
+    }
+   },
+   "amplitude x1.5": {
+    "val": {
+     "cnn": 0.9294,
+     "snn": 0.8975
+    },
+    "test": {
+     "cnn": 0.538,
+     "snn": 0.5302
+    }
+   },
+   "first half only": {
+    "val": {
+     "cnn": 0.6173,
+     "snn": 0.6378
+    },
+    "test": {
+     "cnn": 0.3973,
+     "snn": 0.4236
+    }
+   },
+   "rotated 20 deg about x": {
+    "val": {
+     "cnn": 0.9112,
+     "snn": 0.9362
+    },
+    "test": {
+     "cnn": 0.5437,
+     "snn": 0.5785
+    }
+   },
+   "rotated 20 deg about y": {
+    "val": {
+     "cnn": 0.9157,
+     "snn": 0.9157
+    },
+    "test": {
+     "cnn": 0.5579,
+     "snn": 0.5771
+    }
+   },
+   "rotated 20 deg about z": {
+    "val": {
+     "cnn": 0.9112,
+     "snn": 0.918
+    },
+    "test": {
+     "cnn": 0.5174,
+     "snn": 0.5707
+    }
+   },
+   "rotated 45 deg about x": {
+    "val": {
+     "cnn": 0.8383,
+     "snn": 0.861
+    },
+    "test": {
+     "cnn": 0.4705,
+     "snn": 0.5394
+    }
+   },
+   "rotated 45 deg about y": {
+    "val": {
+     "cnn": 0.8497,
+     "snn": 0.8428
+    },
+    "test": {
+     "cnn": 0.5828,
+     "snn": 0.58
+    }
+   },
+   "rotated 45 deg about z": {
+    "val": {
+     "cnn": 0.7859,
+     "snn": 0.8907
+    },
+    "test": {
+     "cnn": 0.4904,
+     "snn": 0.5522
+    }
+   },
+   "rotated 90 deg about x": {
+    "val": {
+     "cnn": 0.4601,
+     "snn": 0.6355
+    },
+    "test": {
+     "cnn": 0.4378,
+     "snn": 0.4023
+    }
+   },
+   "rotated 90 deg about y": {
+    "val": {
+     "cnn": 0.5877,
+     "snn": 0.6856
+    },
+    "test": {
+     "cnn": 0.5473,
+     "snn": 0.5856
+    }
+   },
+   "rotated 90 deg about z": {
+    "val": {
+     "cnn": 0.4715,
+     "snn": 0.6014
+    },
+    "test": {
+     "cnn": 0.4797,
+     "snn": 0.5181
+    }
+   }
+  }
+ }
+}

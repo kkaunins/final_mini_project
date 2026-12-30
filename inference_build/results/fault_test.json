@@ -1,0 +1,31 @@
+{
+ "cut_off": {
+  "sent": 20,
+  "error_packet": 20,
+  "wrongly_accepted": 0,
+  "recovered": 20,
+  "pass": true
+ },
+ "wrong_checksum": {
+  "sent": 20,
+  "error_packet": 20,
+  "wrongly_accepted": 0,
+  "recovered": 20,
+  "pass": true
+ },
+ "invalid_set": {
+  "sent": 20,
+  "error_packet": 20,
+  "wrongly_accepted": 0,
+  "recovered": 20,
+  "pass": true
+ },
+ "invalid_set_full": {
+  "sent": 20,
+  "error_packet": 20,
+  "wrongly_accepted": 0,
+  "recovered": 20,
+  "pass": true
+ },
+ "time": "2026-12-23 20:53:41"
+}
